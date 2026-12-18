@@ -50,17 +50,18 @@ public class BookService : IBookService
         _dbContext.SaveChanges();
         return newBook;
     }
-     public string DeleteBook(int id)
+     public bool DeleteBook(int id)
     {
         var DeletedBook = _dbContext.Books.Find(id);
         if(DeleteBook == null)
         {
-            return "Book Don't exist";
-
+            return false;
         }
         _dbContext.Remove(DeleteBook);
         _dbContext.SaveChanges();
-        return $"Deleted Successfully";
+        return true;
+        
+      
     }
 
 

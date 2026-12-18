@@ -53,12 +53,13 @@ public class BookController : ControllerBase
     [HttpDelete("{id}")]
     public IActionResult Delete(int id)
     {
-        var result = _bookService.DeleteBook(id);
+        
+         var deleted =_bookService.DeleteBook(id);
+         if(deleted == false)
+        {
+            return NotFound();
+        }
         return NoContent();
-         
     }
-
-    
-
 
 }

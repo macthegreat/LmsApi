@@ -9,6 +9,6 @@ public interface IBookService
     Book? GetBookById(int id);
     Book? UpdateBook(int id,BookUpdateDto bookUpdateDto);
     Book CreateNewBook(BookRequestDto bookRequestDto);
-    string DeleteBook(int id);
+    bool DeleteBook(int id);
     
 }
