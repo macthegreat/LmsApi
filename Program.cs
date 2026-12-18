@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using LmsApi.Data;
 using LmsApi.models;
 using LmsApi.Services.BookServices;
+using LmsApi.Services.AuthorServices;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -12,6 +13,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<LmsDbContext>(options => options.UseNpgsql(builder.Configuration.GetConnectionString("LmsDatabase")));
 builder.Services.AddScoped<IBookService, BookService>();
+builder.Services.AddScoped<IAuthorService , AuthorService>();
+
 
 var app = builder.Build();
 

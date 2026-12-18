@@ -1,6 +1,7 @@
 using LmsApi.models;
 using LmsApi.Dtos;
 using LmsApi.Data;
+using LmsApi.Query;
 
 
 namespace LmsApi.Services.BookServices;
@@ -13,9 +14,13 @@ public class BookService : IBookService
         _dbContext = lmsDbContext;
     }
 
-    public List<Book> GetAllBook()
+    public List<Book> GetAllBook(BookQuery query)
     {
-       var result = _dbContext.Books.ToList();
+       var result = _dbContext.Books
+       .Where(b => query.Author == null || b.Author ==query.Author)
+       .Skip((1-query.Page)*query.PageSize)
+       .Take(query.PageSize)
+       .ToList();
        return result;
     }
     public Book? GetBookById(int id)
@@ -61,7 +66,6 @@ public class BookService : IBookService
         _dbContext.SaveChanges();
         return true;
         
-      
     }
 
 

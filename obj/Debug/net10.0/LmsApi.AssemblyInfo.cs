@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1206d8d0f6f46b23106235ee7465f49213f1f87")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+878b4c79c8aafc1d84a42746fda40b3a3b1a5617")]
 [assembly: System.Reflection.AssemblyProductAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

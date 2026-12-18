@@ -2,6 +2,7 @@ using LmsApi.Data;
 using LmsApi.Dtos;
 using LmsApi.models;
 using LmsApi.Services.BookServices;
+using LmsApi.Query;
 using Microsoft.AspNetCore.Mvc;
 
 namespace LmsApi.Controller.BookController;
@@ -19,9 +20,9 @@ public class BookController : ControllerBase
     }
 
     [HttpGet()]
-    public IActionResult GetAllBook()
+    public IActionResult GetAllBook([FromQuery] BookQuery query)
     {
-        var result = _bookService.GetAllBook();
+        var result = _bookService.GetAllBook(query);
         return Ok(result);
     }
     [HttpGet("{id}")]
