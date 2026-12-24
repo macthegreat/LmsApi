@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("ad32a709-ed9f-4bc2-8a93-d8847cf1d03a")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+878b4c79c8aafc1d84a42746fda40b3a3b1a5617")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40a0a11cfac9ef04bd57ffa018f241faaa1c512e")]
 [assembly: System.Reflection.AssemblyProductAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LmsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

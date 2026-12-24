@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using AddisEats.Api.Validation;
 using LmsApi.Enums;
 using LmsApi.models;
 using LmsApi.Validation;
@@ -14,7 +15,10 @@ public class CreateUserDto
     [Email]
     public string Email{get;set;}
     [Required]
-    public string PasswordHash{get;set;}
+    [EthiopianMobile]
+    public string PhoneNumber{get;set;}
+    [Required]
+    public string Password{get;set;}
     public UserRole UserRole {get;set;}
 
 }
